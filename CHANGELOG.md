@@ -10,6 +10,36 @@ release; the `1.0.0-beta.<n>` entries below it are the pre-stable line.
 
 ## [Unreleased]
 
+## [1.33.0] - 2026-12-04
+
+### Added
+
+- **Review service and stack actions in one place.** See what will stop, what
+  will stay running, and what needs approval. Supported MCP clients can resume
+  the same request after approval.
+- **Set a timeout for each Uptime monitor.** Give slower endpoints more time
+  to respond, or leave the field blank to use the default.
+
+### Changed
+
+- **Switch stacks from the menu bar.** Available switches are grouped under
+  the active stack. Open a stack's details from its name and see how long
+  services have been running when Switchboard can verify their start times.
+- **Find recent failures in System Logs.** Mac crashes, Simulator crashes,
+  diagnostics, and macOS memory reports appear separately. Open the log file
+  containing the latest error in the 24-hour view.
+- **Manage supported background services at login separately.** Starting,
+  stopping, or restarting these services preserves their login setting.
+
+### Fixed
+
+- **Stack shutdown stays visible.** Reopening the app or menu bar shows
+  pending shutdowns while Switchboard verifies the result. Shared dependencies
+  stay running while other services need them.
+- **Import previews match the applied changes.** See removals and stack
+  membership changes before importing. A port suggestion failure no longer
+  blocks an otherwise valid import.
+
 ## [1.32.0] - 2026-11-15
 
 ### Added
