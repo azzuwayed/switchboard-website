@@ -437,6 +437,10 @@ export function buildPageModel(product, media, locale) {
     });
   }
 
+  const manifestName = new URL(
+    manifest.links.download.manifestUrl,
+  ).pathname.slice(1);
+  const downloadManifest = `${config.prefix}${manifestName}`;
   const screenshots = [...mediaByKey.values()]
     .filter((item) => item.role === "screenshot")
     .map((item) => item.absoluteSrc);
@@ -444,6 +448,7 @@ export function buildPageModel(product, media, locale) {
   return {
     config,
     content,
+    downloadManifest,
     displayName,
     title,
     description,
@@ -461,7 +466,10 @@ export function buildPageModel(product, media, locale) {
       name: displayName,
       alternateName,
       applicationCategory: "DeveloperApplication",
-      operatingSystem: "macOS 12 or later",
+      operatingSystem:
+        manifestName === "updates-v2.json"
+          ? "macOS 27 or later"
+          : "macOS 12 or later",
       url: config.canonical,
       description,
       image: `${siteOrigin}/${socialRelativePath}`,
@@ -482,7 +490,33 @@ export function buildPageModel(product, media, locale) {
 export function pageDirectives(product, media, locale) {
   const model = buildPageModel(product, media, locale);
   const { config } = model;
+  const arm64 = model.downloadManifest.endsWith("updates-v2.json");
+  const requirements =
+    locale === "ar"
+      ? arm64
+        ? [
+            "macOS 27 أو أحدث",
+            "Apple Silicon",
+            "يتطلب التطبيق جهاز Mac بمعالج Apple Silicon ونظام macOS 27 أو أحدث.",
+          ]
+        : [
+            "macOS 12 أو أحدث",
+            "Apple Silicon + Intel",
+            "يعمل التطبيق على أجهزة Mac بمعالجات Apple Silicon وIntel مع macOS 12 أو أحدث.",
+          ]
+      : arm64
+        ? [
+            "macOS 27 or later",
+            "Apple Silicon",
+            "Requires a Mac with Apple Silicon and macOS 27 or later.",
+          ]
+        : [
+            "macOS 12 or later",
+            "Apple Silicon + Intel",
+            "Supports Apple Silicon and Intel Macs on macOS 12 or later.",
+          ];
   return {
+    downloadManifest: model.downloadManifest,
     page: config.page,
     title: model.title,
     metaByName: [
@@ -515,6 +549,10 @@ export function pageDirectives(product, media, locale) {
     ],
     fields: [
       ["displayName", model.displayName],
+      ["minimumMacos", requirements[0]],
+      ["architectures", requirements[1]],
+      ["installRequirements", requirements[2]],
+      ["supportedMacs", requirements[2]],
       ...["tag", "overview", "audience"].map((field) => [
         field,
         model.content[field],
@@ -735,6 +773,9 @@ export function renderPage(html, directives) {
       `${open}\n${JSON.stringify(directives.jsonLd, null, 2).replaceAll("<", "\\u003c")}\n${close}`,
   );
 
+  html = html.replace(/<a\b[^>]*\bdata-switchboard-download\b[^>]*>/g, (tag) =>
+    replaceTagAttribute(tag, "data-updates-url", directives.downloadManifest),
+  );
   for (const [field, value] of directives.fields) {
     replaceElement(`data-product-field="${field}"`, value, field);
   }

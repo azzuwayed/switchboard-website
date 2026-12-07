@@ -176,8 +176,10 @@
             </div>
             <p class="download-details">
               <span>No account needed</span>
-              <span>macOS 12 or later</span>
-              <span dir="ltr">Apple Silicon + Intel</span>
+              <span data-product-field="minimumMacos">macOS 12 or later</span>
+              <span dir="ltr" data-product-field="architectures"
+                >Apple Silicon + Intel</span
+              >
               <span
                 data-version-chip
                 class="version-chip"
@@ -246,9 +248,8 @@
               />
             </picture>
           </figure>
-          <p class="install-note">
-            Universal build for Apple Silicon and Intel Macs, macOS 12
-            (Monterey) or later.
+          <p class="install-note" data-product-field="installRequirements">
+            Supports Apple Silicon and Intel Macs on macOS 12 or later.
           </p>
         </div>
       </section>
@@ -1076,9 +1077,8 @@
             <details>
               <summary>Which Macs are supported?</summary>
               <div class="faq-body">
-                <p>
-                  macOS 12 (Monterey) or newer, on Apple Silicon and Intel.
-                  Direct releases are universal builds.
+                <p data-product-field="supportedMacs">
+                  Supports Apple Silicon and Intel Macs on macOS 12 or later.
                 </p>
               </div>
             </details>

@@ -135,12 +135,17 @@ function publicationMedia(product) {
 
 function validUpdater(manifest) {
   const version = manifest?.version;
-  const dmg = manifest?.macos?.universal?.dmg;
+  const arm64 = Number(version?.split(".", 1)[0]) >= 2;
+  const architecture = arm64 ? "arm64" : "universal";
+  const dmg = manifest?.macos?.[architecture]?.dmg;
   return (
     manifest?.schemaVersion === 1 &&
     /^\d+\.\d+\.\d+$/.test(version ?? "") &&
     manifest.latest === version &&
     /^\d+(?:\.\d+){1,2}$/.test(manifest.minimumSystemVersion ?? "") &&
+    (!arm64 ||
+      (Number(manifest.minimumSystemVersion.split(".", 1)[0]) >= 27 &&
+        Object.keys(manifest.macos ?? {}).join(",") === "arm64")) &&
     Object.keys(dmg ?? {})
       .sort()
       .join(",") === "sha256,sizeBytes,url" &&
@@ -148,7 +153,7 @@ function validUpdater(manifest) {
     Number.isSafeInteger(dmg?.sizeBytes) &&
     dmg.sizeBytes > 0 &&
     dmg.url ===
-      `https://github.com/azzuwayed/switchboard-website/releases/download/v${version}/Switchboard-v${version}-macos-universal.dmg`
+      `https://github.com/azzuwayed/switchboard-website/releases/download/v${version}/Switchboard-v${version}-macos-${architecture}.dmg`
   );
 }
 
@@ -216,7 +221,9 @@ if (product?.manifest) {
     "https://github.com/azzuwayed/switchboard-website/releases/latest",
   ]);
   if (
-    download?.manifestUrl !== `${siteOrigin}/updates.json` ||
+    ![`${siteOrigin}/updates.json`, `${siteOrigin}/updates-v2.json`].includes(
+      download?.manifestUrl,
+    ) ||
     !validFallbacks.has(download?.fallbackUrl) ||
     !download?.allowedUrlPrefixes?.includes(
       "https://github.com/azzuwayed/switchboard-website/releases/download/",
@@ -396,13 +403,18 @@ for (const expected of [
   }
 }
 
+const manifestName = product?.manifest?.links?.download?.manifestUrl?.endsWith(
+  "/updates-v2.json",
+)
+  ? "updates-v2.json"
+  : "updates.json";
 let updater;
 try {
-  updater = JSON.parse(read(path.join(root, "updates.json")));
+  updater = JSON.parse(read(path.join(root, manifestName)));
   if (!validUpdater(updater))
-    failures.push("updates.json: invalid trusted DMG pointer");
+    failures.push(`${manifestName}: invalid trusted DMG pointer`);
 } catch (error) {
-  failures.push(`updates.json: invalid JSON: ${error.message}`);
+  failures.push(`${manifestName}: invalid JSON: ${error.message}`);
 }
 
 const downloadScriptPath = path.join(root, "download.js");
@@ -410,12 +422,14 @@ if (!fs.existsSync(downloadScriptPath)) {
   failures.push("missing download.js");
 } else if (updater) {
   const script = read(downloadScriptPath);
+  const architecture =
+    manifestName === "updates-v2.json" ? "arm64" : "universal";
   try {
     new vm.Script(script, { filename: "download.js" });
     const accepted = await resolvedDownload(script, updater);
     if (
       !accepted.hrefs.every(
-        (href) => href === updater.macos.universal.dmg.url,
+        (href) => href === updater.macos[architecture].dmg.url,
       ) ||
       accepted.chip.textContent !== `v${updater.version}` ||
       accepted.chip.hidden ||
@@ -427,9 +441,9 @@ if (!fs.existsSync(downloadScriptPath)) {
       ...updater,
       macos: {
         ...updater.macos,
-        universal: {
+        [architecture]: {
           dmg: {
-            ...updater.macos.universal.dmg,
+            ...updater.macos[architecture].dmg,
             url: "https://example.test/Switchboard.dmg",
           },
         },
@@ -477,7 +491,7 @@ for (const [file, prefix] of [
       !match[0].includes(
         'href="https://github.com/azzuwayed/switchboard-website/releases/latest"',
       ) ||
-      !match[0].includes(`data-updates-url="${prefix}updates.json"`)
+      !match[0].includes(`data-updates-url="${prefix}${manifestName}"`)
     ) {
       failures.push(
         `${file}: download CTA lacks trusted discovery and fallback`,

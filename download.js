@@ -6,13 +6,19 @@
   function resolveDmg(manifest) {
     const version = manifest?.version;
     const latest = manifest?.latest;
-    const dmg = manifest?.macos?.universal?.dmg;
-    const expectedUrl = `${allowedPrefix}v${version}/Switchboard-v${version}-macos-universal.dmg`;
+    const appleSiliconOnly = Number(version?.split(".", 1)[0]) >= 2;
+    const dmg =
+      manifest?.macos?.[appleSiliconOnly ? "arm64" : "universal"]?.dmg;
+    const architecture = appleSiliconOnly ? "arm64" : "universal";
+    const expectedUrl = `${allowedPrefix}v${version}/Switchboard-v${version}-macos-${architecture}.dmg`;
     if (
       manifest?.schemaVersion !== 1 ||
       !/^\d+\.\d+\.\d+$/.test(version ?? "") ||
       latest !== version ||
       !/^\d+(?:\.\d+){1,2}$/.test(manifest?.minimumSystemVersion ?? "") ||
+      (appleSiliconOnly &&
+        (Number(manifest.minimumSystemVersion.split(".", 1)[0]) < 27 ||
+          Object.keys(manifest?.macos ?? {}).join(",") !== "arm64")) ||
       Object.keys(dmg ?? {})
         .sort()
         .join(",") !== "sha256,sizeBytes,url" ||
