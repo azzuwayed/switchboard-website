@@ -10,6 +10,36 @@ release; the `1.0.0-beta.<n>` entries below it are the pre-stable line.
 
 ## [Unreleased]
 
+## [1.34.0] - 2026-12-10
+
+Switchboard 1.34.0 is the final universal release. It supports Intel and
+Apple silicon Macs running macOS 12 or later.
+
+### Added
+
+- **Prepare for Switchboard 2.0.** On Apple silicon with macOS 27 or later,
+  Switchboard can offer the upgrade when it becomes available. You choose
+  when to install it.
+- **Manage recurring approvals.** Review pending actions from Home or the
+  menu bar. Give verified MCP clients ongoing permission for specific actions
+  and review or revoke those permissions in MCP Access.
+- **Bring your setup with you.** Preview a YAML import or restore a local
+  backup during first-run setup. Preview changes before applying a monitoring
+  profile.
+
+### Changed
+
+- **A refreshed look.** Cobalt themes update the light and dark appearance.
+  Home puts running services and items that need attention up front. The
+  menu bar groups services by project and shows verified running times.
+
+### Fixed
+
+- **Recover after an interrupted configuration change.** Switchboard restores
+  the previous saved configuration on restart.
+- **Keep service details useful during a failed refresh.** See the last known
+  status and when it was checked.
+
 ## [1.33.0] - 2026-12-04
 
 ### Added
