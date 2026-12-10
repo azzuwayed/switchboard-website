@@ -1,55 +1,55 @@
 {
   "schemaVersion": 1,
-  "latest": "1.33.0",
+  "latest": "1.34.0",
   "critical": false,
-  "releasedAt": "2026-12-04T20:54:08.629Z",
+  "releasedAt": "2026-12-10T11:41:43.623Z",
   "minimumSystemVersion": "12.0",
   "channel": "stable",
   "macos": {
     "arm64": {
       "dmg": {
-        "url": "https://github.com/azzuwayed/switchboard-website/releases/download/v1.33.0/Switchboard-v1.33.0-macos-universal.dmg",
-        "sha256": "f4316028ca5dda535da4f2a495ae0b250c2c0ff3b14ffefa4dc2a365b15606c2",
-        "sizeBytes": 42310602
+        "url": "https://github.com/azzuwayed/switchboard-website/releases/download/v1.34.0/Switchboard-v1.34.0-macos-universal.dmg",
+        "sha256": "1388526f7f3d0b068ba9957e16765d68a02ba2624dd6822e51a1cb42cccee453",
+        "sizeBytes": 43434147
       }
     },
     "x86_64": {
       "dmg": {
-        "url": "https://github.com/azzuwayed/switchboard-website/releases/download/v1.33.0/Switchboard-v1.33.0-macos-universal.dmg",
-        "sha256": "f4316028ca5dda535da4f2a495ae0b250c2c0ff3b14ffefa4dc2a365b15606c2",
-        "sizeBytes": 42310602
+        "url": "https://github.com/azzuwayed/switchboard-website/releases/download/v1.34.0/Switchboard-v1.34.0-macos-universal.dmg",
+        "sha256": "1388526f7f3d0b068ba9957e16765d68a02ba2624dd6822e51a1cb42cccee453",
+        "sizeBytes": 43434147
       }
     },
     "universal": {
       "dmg": {
-        "url": "https://github.com/azzuwayed/switchboard-website/releases/download/v1.33.0/Switchboard-v1.33.0-macos-universal.dmg",
-        "sha256": "f4316028ca5dda535da4f2a495ae0b250c2c0ff3b14ffefa4dc2a365b15606c2",
-        "sizeBytes": 42310602
+        "url": "https://github.com/azzuwayed/switchboard-website/releases/download/v1.34.0/Switchboard-v1.34.0-macos-universal.dmg",
+        "sha256": "1388526f7f3d0b068ba9957e16765d68a02ba2624dd6822e51a1cb42cccee453",
+        "sizeBytes": 43434147
       }
     }
   },
-  "releaseNotesUrl": "https://github.com/azzuwayed/switchboard-website/releases/tag/v1.33.0",
+  "releaseNotesUrl": "https://github.com/azzuwayed/switchboard-website/releases/tag/v1.34.0",
   "downloadPageUrl": "https://switchboard.azzuwayed.com/",
-  "notes": "Switchboard 1.33.0 — see release notes for details.",
+  "notes": "Switchboard 1.34.0 — see release notes for details.",
   "highlights": [
-    "Review service and stack actions in one place. See what will stop, what will stay running, and what needs approval. Supported MCP clients can resume the same request after approval.",
-    "Set a timeout for each Uptime monitor. Give slower endpoints more time to respond, or leave the field blank to use the default.",
-    "Switch stacks from the menu bar. Available switches are grouped under the active stack. Open a stack's details from its name and see how long services have been running when Switchboard can verify their start times."
+    "Prepare for Switchboard 2.0. On Apple silicon with macOS 27 or later, Switchboard can offer the upgrade when it becomes available. You choose when to install it.",
+    "Manage recurring approvals. Review pending actions from Home or the menu bar. Give verified MCP clients ongoing permission for specific actions and review or revoke those permissions in MCP Access.",
+    "Bring your setup with you. Preview a YAML import or restore a local backup during first-run setup. Preview changes before applying a monitoring profile."
   ],
-  "version": "1.33.0",
-  "pub_date": "2026-12-04T20:54:08.629Z",
+  "version": "1.34.0",
+  "pub_date": "2026-12-10T11:41:43.623Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMFFHOUZidHh3UTJHWDhKV0toWW9XT20raDFjdEF4YTAvKzRpS0crZXgrK1AyeWhEbHFPV3RZOW9jVisydjJwWnNTaDJGWjRDYVp1RzRseWdJaEZxTk8rTzg0RWpCelFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE3NTgzCWZpbGU6U3dpdGNoYm9hcmQuYXBwLnRhci5negl2ZXJzaW9uOjEuMzMuMApmeDVyWDdWTlRESGlmL3dWMFRNcFVGWkdLalQvR1p6YWpBMUZWMWp0ZUZPdEpscjlvZkVVK3N2NUdQVVBXWEptYXFNK1FEbW5kVUR4U0M2Y0xmdGFCdz09Cg==",
-      "url": "https://github.com/azzuwayed/switchboard-website/releases/download/v1.33.0/Switchboard-v1.33.0-macos-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMFFHOUZidHh3UTNLQk03VGdhSlpkT1VaWW5YV0hTZ0Eydy80emRJRDZOYTYxTWF0dUNOVjJMNlMrMXV1anNSTHVYZXhmSDY2NVg3cnZDRGVTcjRBakJVSEZ0eXFrSVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAyNTg0CWZpbGU6U3dpdGNoYm9hcmQuYXBwLnRhci5negl2ZXJzaW9uOjEuMzQuMApSeTJ0M1JVb2NLa0luNDBISGE0RXI1NndGSlpSUWV2bkt2QWY3VVJmS2Z1a2U1cU1FS1pKbytXLzcxdWkwTjN2N3NPaGdFUEhSN0tWVTh3TExNczlEZz09Cg==",
+      "url": "https://github.com/azzuwayed/switchboard-website/releases/download/v1.34.0/Switchboard-v1.34.0-macos-universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMFFHOUZidHh3UTJHWDhKV0toWW9XT20raDFjdEF4YTAvKzRpS0crZXgrK1AyeWhEbHFPV3RZOW9jVisydjJwWnNTaDJGWjRDYVp1RzRseWdJaEZxTk8rTzg0RWpCelFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE3NTgzCWZpbGU6U3dpdGNoYm9hcmQuYXBwLnRhci5negl2ZXJzaW9uOjEuMzMuMApmeDVyWDdWTlRESGlmL3dWMFRNcFVGWkdLalQvR1p6YWpBMUZWMWp0ZUZPdEpscjlvZkVVK3N2NUdQVVBXWEptYXFNK1FEbW5kVUR4U0M2Y0xmdGFCdz09Cg==",
-      "url": "https://github.com/azzuwayed/switchboard-website/releases/download/v1.33.0/Switchboard-v1.33.0-macos-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMFFHOUZidHh3UTNLQk03VGdhSlpkT1VaWW5YV0hTZ0Eydy80emRJRDZOYTYxTWF0dUNOVjJMNlMrMXV1anNSTHVYZXhmSDY2NVg3cnZDRGVTcjRBakJVSEZ0eXFrSVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAyNTg0CWZpbGU6U3dpdGNoYm9hcmQuYXBwLnRhci5negl2ZXJzaW9uOjEuMzQuMApSeTJ0M1JVb2NLa0luNDBISGE0RXI1NndGSlpSUWV2bkt2QWY3VVJmS2Z1a2U1cU1FS1pKbytXLzcxdWkwTjN2N3NPaGdFUEhSN0tWVTh3TExNczlEZz09Cg==",
+      "url": "https://github.com/azzuwayed/switchboard-website/releases/download/v1.34.0/Switchboard-v1.34.0-macos-universal.app.tar.gz"
     }
   },
   "switchboard": {
-    "payloadBase64": "eyJzY2hlbWFWZXJzaW9uIjoyLCJyZXZpc2lvbiI6MTAsImNoYW5uZWwiOiJzdGFibGUiLCJ2ZXJzaW9uIjoiMS4zMy4wIiwicHVibGlzaGVkQXQiOiIyMDI2LTEyLTA0VDIwOjU0OjA4LjYyOVoiLCJleHBpcmVzQXQiOiIyMDI3LTAzLTA0VDIwOjU0OjA4LjYyOVoiLCJlbmFibGVkIjp0cnVlLCJjcml0aWNhbCI6ZmFsc2UsIm1pbmltdW1NYWNvcyI6IjEyLjAiLCJhcmNoaXZlIjp7InVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9henp1d2F5ZWQvc3dpdGNoYm9hcmQtd2Vic2l0ZS9yZWxlYXNlcy9kb3dubG9hZC92MS4zMy4wL1N3aXRjaGJvYXJkLXYxLjMzLjAtbWFjb3MtdW5pdmVyc2FsLmFwcC50YXIuZ3oiLCJzaWduYXR1cmUiOiJkVzUwY25WemRHVmtJR052YlcxbGJuUTZJSE5wWjI1aGRIVnlaU0JtY205dElIUmhkWEpwSUhObFkzSmxkQ0JyWlhrS1VsVlRNRkZIT1VaaWRIaDNVVEpIV0RoS1YwdG9XVzlYVDIwcmFERmpkRUY0WVRBdkt6UnBTMGNyWlhncksxQXllV2hFYkhGUFYzUlpPVzlqVmlzeWRqSndXbk5UYURKR1dqUkRZVnAxUnpSc2VXZEphRVp4VGs4clR6ZzBSV3BDZWxGblBRcDBjblZ6ZEdWa0lHTnZiVzFsYm5RNklIUnBiV1Z6ZEdGdGNEb3hOemsyTkRFM05UZ3pDV1pwYkdVNlUzZHBkR05vWW05aGNtUXVZWEJ3TG5SaGNpNW5lZ2wyWlhKemFXOXVPakV1TXpNdU1BcG1lRFZ5V0RkV1RsUkVTR2xtTDNkV01GUk5jRlZHV2tkTGFsUXZSMXA2WVdwQk1VWldNV3AwWlVaUGRFcHNjamx2WmtWVkszTjJOVWRRVlZCWFdFcHRZWEZOSzFGRWJXNWtWVVI0VTBNMlkweG1kR0ZDZHowOUNnPT0ifSwiZG1nIjp7InVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9henp1d2F5ZWQvc3dpdGNoYm9hcmQtd2Vic2l0ZS9yZWxlYXNlcy9kb3dubG9hZC92MS4zMy4wL1N3aXRjaGJvYXJkLXYxLjMzLjAtbWFjb3MtdW5pdmVyc2FsLmRtZyIsInNoYTI1NiI6ImY0MzE2MDI4Y2E1ZGRhNTM1ZGE0ZjJhNDk1YWUwYjI1MGMyYzBmZjNiMTRmZmVmYTRkYzJhMzY1YjE1NjA2YzIiLCJzaXplQnl0ZXMiOjQyMzEwNjAyfSwicmVsZWFzZU5vdGVzVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2F6enV3YXllZC9zd2l0Y2hib2FyZC13ZWJzaXRlL3JlbGVhc2VzL3RhZy92MS4zMy4wIiwiZG93bmxvYWRQYWdlVXJsIjoiaHR0cHM6Ly9zd2l0Y2hib2FyZC5henp1d2F5ZWQuY29tLyIsIm5vdGVzIjoiU3dpdGNoYm9hcmQgMS4zMy4wIOKAlCBzZWUgcmVsZWFzZSBub3RlcyBmb3IgZGV0YWlscy4iLCJoaWdobGlnaHRzIjpbIlJldmlldyBzZXJ2aWNlIGFuZCBzdGFjayBhY3Rpb25zIGluIG9uZSBwbGFjZS4gU2VlIHdoYXQgd2lsbCBzdG9wLCB3aGF0IHdpbGwgc3RheSBydW5uaW5nLCBhbmQgd2hhdCBuZWVkcyBhcHByb3ZhbC4gU3VwcG9ydGVkIE1DUCBjbGllbnRzIGNhbiByZXN1bWUgdGhlIHNhbWUgcmVxdWVzdCBhZnRlciBhcHByb3ZhbC4iLCJTZXQgYSB0aW1lb3V0IGZvciBlYWNoIFVwdGltZSBtb25pdG9yLiBHaXZlIHNsb3dlciBlbmRwb2ludHMgbW9yZSB0aW1lIHRvIHJlc3BvbmQsIG9yIGxlYXZlIHRoZSBmaWVsZCBibGFuayB0byB1c2UgdGhlIGRlZmF1bHQuIiwiU3dpdGNoIHN0YWNrcyBmcm9tIHRoZSBtZW51IGJhci4gQXZhaWxhYmxlIHN3aXRjaGVzIGFyZSBncm91cGVkIHVuZGVyIHRoZSBhY3RpdmUgc3RhY2suIE9wZW4gYSBzdGFjaydzIGRldGFpbHMgZnJvbSBpdHMgbmFtZSBhbmQgc2VlIGhvdyBsb25nIHNlcnZpY2VzIGhhdmUgYmVlbiBydW5uaW5nIHdoZW4gU3dpdGNoYm9hcmQgY2FuIHZlcmlmeSB0aGVpciBzdGFydCB0aW1lcy4iXX0=",
-    "payloadSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMFFHOUZidHh3UTgrSlIyZllmRWZJUWRsYklKUUEwOGgxby80Wlk0TDI0YktvajZGNm04N1FWRlpaTzhINXp0YzVPV1VCaGQ0S04zRWtud2drWG1tNDBUVldwSlQydHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE3NjQ4CWZpbGU6dXBkYXRlcy1mZWVkLXYxLjMzLjAucGF5bG9hZC5qc29uCnBXNWdMRkQwbFllNGFubFd5TmpHRGlaKzBOVEp3QlpiZUVQQ0NKVFhIanVrNVBqVnJEVExlUzBJcHV5N3RRUkxhMUhxZHBKbXhUVmNlTEhZc2psbEN3PT0K"
+    "payloadBase64": "eyJzY2hlbWFWZXJzaW9uIjoyLCJyZXZpc2lvbiI6MTEsImNoYW5uZWwiOiJzdGFibGUiLCJ2ZXJzaW9uIjoiMS4zNC4wIiwicHVibGlzaGVkQXQiOiIyMDI2LTEyLTEwVDExOjQxOjQzLjYyM1oiLCJleHBpcmVzQXQiOiIyMDI3LTAzLTEwVDExOjQxOjQzLjYyM1oiLCJlbmFibGVkIjp0cnVlLCJjcml0aWNhbCI6ZmFsc2UsIm1pbmltdW1NYWNvcyI6IjEyLjAiLCJhcmNoaXZlIjp7InVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9henp1d2F5ZWQvc3dpdGNoYm9hcmQtd2Vic2l0ZS9yZWxlYXNlcy9kb3dubG9hZC92MS4zNC4wL1N3aXRjaGJvYXJkLXYxLjM0LjAtbWFjb3MtdW5pdmVyc2FsLmFwcC50YXIuZ3oiLCJzaWduYXR1cmUiOiJkVzUwY25WemRHVmtJR052YlcxbGJuUTZJSE5wWjI1aGRIVnlaU0JtY205dElIUmhkWEpwSUhObFkzSmxkQ0JyWlhrS1VsVlRNRkZIT1VaaWRIaDNVVE5MUWswM1ZHZGhTbHBrVDFWYVdXNVlWMGhUWjBFeWR5ODBlbVJKUkRaT1lUWXhUV0YwZFVOT1ZqSk1ObE1yTVhWMWFuTlNUSFZZWlhobVNEWTJOVmczY25aRFJHVlRjalJCYWtKVlNFWjBlWEZyU1ZGQlBRcDBjblZ6ZEdWa0lHTnZiVzFsYm5RNklIUnBiV1Z6ZEdGdGNEb3hOemsyT1RBeU5UZzBDV1pwYkdVNlUzZHBkR05vWW05aGNtUXVZWEJ3TG5SaGNpNW5lZ2wyWlhKemFXOXVPakV1TXpRdU1BcFNlVEowTTFKVmIyTkxhMGx1TkRCSVNHRTBSWEkxTm5kR1NscFNVV1YyYmt0MlFXWTNWVkptUzJaMWEyVTFjVTFGUzFwS2J5dFhMemN4ZFdrd1RqTjJOM05QYUdkRlVFaFNOMHRXVlRoM1RFeE5jemxFWnowOUNnPT0ifSwiZG1nIjp7InVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9henp1d2F5ZWQvc3dpdGNoYm9hcmQtd2Vic2l0ZS9yZWxlYXNlcy9kb3dubG9hZC92MS4zNC4wL1N3aXRjaGJvYXJkLXYxLjM0LjAtbWFjb3MtdW5pdmVyc2FsLmRtZyIsInNoYTI1NiI6IjEzODg1MjZmN2YzZDBiMDY4YmE5OTU3ZTE2NzY1ZDY4YTAyYmEyNjI0ZGQ2ODIyZTUxYTFjYjQyY2NjZWU0NTMiLCJzaXplQnl0ZXMiOjQzNDM0MTQ3fSwicmVsZWFzZU5vdGVzVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL2F6enV3YXllZC9zd2l0Y2hib2FyZC13ZWJzaXRlL3JlbGVhc2VzL3RhZy92MS4zNC4wIiwiZG93bmxvYWRQYWdlVXJsIjoiaHR0cHM6Ly9zd2l0Y2hib2FyZC5henp1d2F5ZWQuY29tLyIsIm5vdGVzIjoiU3dpdGNoYm9hcmQgMS4zNC4wIOKAlCBzZWUgcmVsZWFzZSBub3RlcyBmb3IgZGV0YWlscy4iLCJoaWdobGlnaHRzIjpbIlByZXBhcmUgZm9yIFN3aXRjaGJvYXJkIDIuMC4gT24gQXBwbGUgc2lsaWNvbiB3aXRoIG1hY09TIDI3IG9yIGxhdGVyLCBTd2l0Y2hib2FyZCBjYW4gb2ZmZXIgdGhlIHVwZ3JhZGUgd2hlbiBpdCBiZWNvbWVzIGF2YWlsYWJsZS4gWW91IGNob29zZSB3aGVuIHRvIGluc3RhbGwgaXQuIiwiTWFuYWdlIHJlY3VycmluZyBhcHByb3ZhbHMuIFJldmlldyBwZW5kaW5nIGFjdGlvbnMgZnJvbSBIb21lIG9yIHRoZSBtZW51IGJhci4gR2l2ZSB2ZXJpZmllZCBNQ1AgY2xpZW50cyBvbmdvaW5nIHBlcm1pc3Npb24gZm9yIHNwZWNpZmljIGFjdGlvbnMgYW5kIHJldmlldyBvciByZXZva2UgdGhvc2UgcGVybWlzc2lvbnMgaW4gTUNQIEFjY2Vzcy4iLCJCcmluZyB5b3VyIHNldHVwIHdpdGggeW91LiBQcmV2aWV3IGEgWUFNTCBpbXBvcnQgb3IgcmVzdG9yZSBhIGxvY2FsIGJhY2t1cCBkdXJpbmcgZmlyc3QtcnVuIHNldHVwLiBQcmV2aWV3IGNoYW5nZXMgYmVmb3JlIGFwcGx5aW5nIGEgbW9uaXRvcmluZyBwcm9maWxlLiJdfQ==",
+    "payloadSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMFFHOUZidHh3UThjYU94dGtnQUtibWN0eU1BVEM5WjljQUhIYjZUWW4xclp1WGlQU200YVJoTE8zdFNwajY3T1JyNitTUVdscVNGMHYzeVVKVnJIdEJrMFdKOGVzcWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAyOTAzCWZpbGU6dXBkYXRlcy1mZWVkLXYxLjM0LjAucGF5bG9hZC5qc29uClF1MnA2N0QyMU9yZENIUnVXdzkvMEZqWmlEMkRZRnhReWM5T0hPd2VYa0hBcVJZK2FXbmdTWjFPdkNVZHdtVVFNM1BXdFJDK3JscFpsZmRWVW1SL0RnPT0K"
   }
 }
