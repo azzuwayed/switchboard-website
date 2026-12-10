@@ -10,6 +10,40 @@ release; the `1.0.0-beta.<n>` entries below it are the pre-stable line.
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-10
+
+Switchboard 2.0 requires a Mac with Apple silicon and macOS 27 or later.
+To upgrade in the app, install Switchboard 1.34.0 first, then choose
+**Check now** in **Settings → Updates**. Intel Macs and Macs running earlier
+versions of macOS can continue to use Switchboard 1.34.0.
+
+### Added
+
+- **Set up stacks from a project folder.** Review suggested Local Dev and
+  Local Prod stacks, their commands, and the services they share before
+  saving. Review multiple workspace packages together or use an authorized
+  MCP client to review the same setup.
+- **Fix startup blockers from the stack.** See missing commands, runtime
+  mismatches, and occupied ports before starting or switching. Open the
+  affected service, command, or port directly from the blocker. Relink a
+  supported project if its folder moves.
+- **See what stayed running after Stop.** Open the stack’s Stop details to
+  inspect remaining processes and occupied ports, and see which shared
+  services were kept running.
+
+### Changed
+
+- **Start in Projects.** Search and filter your projects and stacks, pin
+  stacks to the menu bar, and see progress and recent outcomes from Projects,
+  Saved Stacks, and the menu bar.
+- **Keep logs and operations in view.** Open Stream or a stack operation in
+  a separate window while you work in Projects.
+
+### Fixed
+
+- **Keep unrelated stacks intact during setup.** Adding a project preserves
+  other saved stacks even when one has a missing Start or Stop command.
+
 ## [1.34.0] - 2026-12-10
 
 Switchboard 1.34.0 is the final universal release. It supports Intel and
