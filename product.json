@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "productId": "switchboard",
-  "contentRevision": "78d4cff2b30cfdef1b6ef8ada76d0e56287c3888e08d9084103cabb0954a945e",
+  "contentRevision": "2b9bc4d079300d78949a1f573937e3bf9aa44cc31a3eaeebda9e3b7d95a4d760",
   "manifest": {
     "schemaVersion": 3,
     "productId": "switchboard",
@@ -160,7 +160,7 @@
         "ar": "https://github.com/azzuwayed/switchboard-website/releases"
       },
       "download": {
-        "manifestUrl": "https://switchboard.azzuwayed.com/updates.json",
+        "manifestUrl": "https://switchboard.azzuwayed.com/updates-v2.json",
         "fallbackUrl": "https://switchboard.azzuwayed.com",
         "allowedUrlPrefixes": [
           "https://github.com/azzuwayed/switchboard-website/releases/download/"
