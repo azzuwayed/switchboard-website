@@ -10,6 +10,36 @@ release; the `1.0.0-beta.<n>` entries below it are the pre-stable line.
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-17
+
+### Added
+
+- **Manage local PostgreSQL.** Set up PostgreSQL 15 through 19 for disposable
+  tests, persistent project data, or paired recovery drills. Bring compatible
+  databases under Switchboard controls and review runtime updates or restores.
+- **Connect Docker projects.** Set up Docker Desktop from Services, then connect
+  a local Docker Compose or Supabase project to start it, stop it, and view its
+  logs. Try either workflow with a built-in sample.
+- **Diagnose a running process.** Open **Diagnose process** from Observer or
+  service Resources to see its current state and which service may own it.
+
+### Changed
+
+- **Find projects and review stack changes.** Search brings matching projects
+  forward. Stack status shows when a different stack is active and shared
+  services are already running. Switch reviews explain what happens to each
+  service.
+- **Set up MCP for more clients.** Connect GitHub Copilot and local Codex
+  sessions in ChatGPT desktop. Updated guidance covers more clients and helps
+  clean up retired Switchboard registrations.
+
+### Fixed
+
+- **Keep context while data refreshes.** Ports, Activity, and Numerics show
+  available information while loading and keep the last usable results if a
+  refresh fails. Startup, backup review, and license checks show progress or
+  recovery options where needed.
+
 ## [2.0.0] - 2026-12-10
 
 Switchboard 2.0 requires a Mac with Apple silicon and macOS 27 or later.
